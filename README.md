@@ -1,2 +1,1 @@
-# hello-world
-this repository is for practicing the GitHub work flow.
+I am an B.Sc. Agriculture graduate who have no basics in coding. i am here to learn and explore the various things that i can do and accomplish via git hub. i have these random ideas and thoughts that i would like to bring into reality and to do so i need to know how to code or atlesat the bsics of it. i think with the help of Ai and its progress in coding, it would be wise for me to learn how to code and build the things i need with it. ya pretty much thats it. 
